@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RootFPV — Drone racing, technology &amp; gear</title>
+  <meta name="description" content="Race through a virtual FPV course, explore a racing quad, follow drone history and shop for drones, kits and parts.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="flight.css">
+  <link rel="stylesheet" href="workbench.css">
+  <link rel="preload" href="race.png" as="image">
+  <script src="racing.js" defer></script>
+  <script src="workbench.js" defer></script>
+  <script src="flight.js" defer></script>
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.7 13C-2 7.3 5.5-.3 11 5.2l1 1 1-1C18.5-.3 26 7.3 20.3 13Z"/></symbol>
+    <symbol id="basket" viewBox="0 0 24 24"><path d="M1 3h3l3 13h12l3-10H5"/><circle cx="8" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3v18l15-9z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+    <symbol id="parcel" viewBox="0 0 24 24"><path d="m12 1 10 5.5v11L12 23 2 17.5v-11L12 1Zm0 22V12L2 6.5M12 12l10-5.5M7 3.75l10 5.5V13"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap row">
+      <button id="menu-toggle" aria-label="Navigation" aria-controls="navigation" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+      <a class="brand" href="#home" aria-label="RootFPV home"><img src="mark.svg" alt=""><span>Root<b>FPV</b></span></a>
+      <nav id="navigation" aria-label="Main"></nav>
+      <div class="tools">
+        <a aria-label="Search products" title="Search" href="#search"><svg><use href="#search"/></svg></a>
+        <a aria-label="Wishlist" title="Wishlist" href="#wishlist" id="saved"><svg><use href="#heart"/></svg></a>
+        <a aria-label="My orders" title="My orders" href="#orders"><svg><use href="#parcel"/></svg></a>
+        <a aria-label="Shopping cart" title="Shopping cart" href="#cart"><svg><use href="#basket"/></svg><span id="count">0</span></a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div id="store">
+      <section class="hero" data-id="race" aria-label="Racing and featured drones" aria-roledescription="carousel">
+        <div class="wrap">
+          <div id="slide" aria-live="polite"></div>
+          <div class="row controls">
+            <div id="slides"></div>
+            <div class="arrows">
+              <button data-step="-1" aria-label="Previous slide"><svg><use href="#arrow"/></svg></button>
+              <button data-step="1" aria-label="Next slide"><svg><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="discover" aria-label="Explore drones">
+        <div class="wrap stories">
+          <a href="#lab"><img src="anatomy.png" alt=""><small>Drone lab</small><strong>Inside a racing quad</strong><svg><use href="#arrow"/></svg></a>
+          <a href="#workbench"><img src="bench.png" alt=""><small>Workbench</small><strong>Build your own drone</strong><svg><use href="#arrow"/></svg></a>
+          <a href="#timeline"><img src="history.png" alt=""><small>Timeline</small><strong>Past &amp; future of flight</strong><svg><use href="#arrow"/></svg></a>
+        </div>
+      </section>
+      <section class="wrap collection">
+        <div class="row">
+          <h2>Shop by Category</h2>
+          <a href="#shop" class="more">View all products <svg><use href="#arrow"/></svg></a>
+        </div>
+        <div id="categories"></div>
+      </section>
+    </div>
+    <section class="wrap" id="catalog">
+      <div id="searchbar" hidden>
+        <svg><use href="#search"/></svg>
+        <input type="search" id="query" placeholder="Search drones, parts and accessories" aria-label="Search catalog">
+        <a aria-label="Close search" href="#shop"><svg><use href="#close"/></svg></a>
+      </div>
+      <div class="row">
+        <h2 id="title">Best Sellers</h2>
+        <div class="sort">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="low">Price, low to high</option>
+            <option value="high">Price, high to low</option>
+            <option value="name">Name, A to Z</option>
+          </select>
+          <svg><use href="#down"/></svg>
+        </div>
+      </div>
+      <div id="filters" aria-label="Categories"></div>
+      <div id="grid" aria-live="polite">Loading products…</div>
+      <a href="#shop" class="outline" id="see-all">Shop all products <svg><use href="#arrow"/></svg></a>
+    </section>
+    <section class="wrap page" id="page" hidden></section>
+    <div id="explore" hidden></div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="columns">
+        <div>
+          <a class="brand" href="#home"><img src="mark.svg" alt=""><span>Root<b>FPV</b></span></a>
+          <p>First-person drone racing<br>from the workbench to the track.</p>
+          <div class="explore-links"><a href="#racing">Race</a><a href="#lab">Drone lab</a><a href="#workbench">Workbench</a><a href="#timeline">Timeline</a></div>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <a href="#shop">All products</a>
+          <a href="#new">New arrivals</a>
+          <a href="#shop/fpv-drones">FPV drones</a>
+          <a href="#shop/fpv-kits">FPV kits</a>
+          <a href="#shop/fpv-parts">FPV parts</a>
+        </div>
+        <div>
+          <h3>Customer service</h3>
+          <a href="#orders">My orders</a>
+          <a href="#cart">Shopping cart</a>
+          <a href="#wishlist">Wishlist</a>
+          <a href="#delivery">Delivery &amp; pickup</a>
+        </div>
+        <div>
+          <h3>Our locations</h3>
+          <address><strong>Deira, Dubai</strong><br>United Arab Emirates</address>
+          <address><strong>Chennai, Tamil Nadu</strong><br>India</address>
+        </div>
+      </div>
+      <div class="row legal"><span>© 2026 RootFPV</span><span>USD · Demo store · No real payments or shipments</span></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="panel-title">
+    <button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button>
+    <div id="panel"></div>
+  </dialog>
+</body>
+</html>

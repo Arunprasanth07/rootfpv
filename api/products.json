@@ -1,0 +1,506 @@
+[
+  {
+    "id": "breeze",
+    "name": "Breeze 65 Whoop",
+    "category": "FPV drones",
+    "price": 99,
+    "image": 16,
+    "specs": ["65 mm", "1S", "ELRS 2.4 GHz"],
+    "description": "Fly tight indoor lines with a lightweight brushless quad and full propeller guards. Pair with an ELRS radio and analog goggles.",
+    "badge": "New"
+  },
+  {
+    "id": "launch",
+    "name": "Launch FPV Kit",
+    "category": "FPV kits",
+    "price": 239,
+    "image": 18,
+    "specs": ["75 mm", "Ready to fly", "Analog video"],
+    "description": "Start flying with a pre-bound ducted quad, radio, goggles, two batteries and a USB charger in one box.",
+    "badge": "Best seller"
+  },
+  {
+    "id": "link",
+    "name": "Link Pro Radio",
+    "category": "Radio controllers",
+    "price": 119,
+    "image": 17,
+    "specs": ["ELRS 2.4 GHz", "Hall gimbals", "USB-C"],
+    "description": "A gamepad-style transmitter with adjustable sticks and USB simulator support. Pairs with the Breeze 65 and Dash 75.",
+    "badge": "New"
+  },
+  {
+    "id": "horizon",
+    "name": "Horizon 7 FPV",
+    "category": "FPV drones",
+    "price": 579,
+    "image": 19,
+    "specs": ["7-inch", "6S", "GPS"],
+    "description": "A long-range cruiser with a rigid carbon chassis and room for a large flight pack and action camera.",
+    "badge": "New"
+  },
+  {
+    "id": "pulse",
+    "name": "Pulse 6S Battery",
+    "category": "Batteries",
+    "price": 39,
+    "image": 20,
+    "specs": ["1,300 mAh", "6S LiPo", "XT60"],
+    "description": "A compact high-discharge flight pack for the Vector 5, with a short power lead and XT60 connector."
+  },
+  {
+    "id": "nano",
+    "name": "Nano FPV Camera",
+    "category": "FPV parts",
+    "price": 35,
+    "image": 21,
+    "specs": ["14 mm", "1200 TVL", "Analog"],
+    "description": "A wide-angle analog camera in a compact housing with side mounting points."
+  },
+  {
+    "id": "scope",
+    "name": "Scope FPV Goggles",
+    "category": "Goggles",
+    "price": 149,
+    "image": 22,
+    "specs": ["5.8 GHz", "Analog", "Built-in DVR"],
+    "description": "Watch and record analog flights with a dual-antenna receiver and an adjustable three-point head strap.",
+    "badge": "New"
+  },
+  {
+    "id": "dash",
+    "name": "Dash 75 Whoop",
+    "category": "FPV drones",
+    "price": 129,
+    "image": 23,
+    "specs": ["75 mm", "1S", "ELRS 2.4 GHz"],
+    "description": "A red ducted racer with an analog camera and brushless motors for indoor practice and sheltered courses."
+  },
+  {
+    "id": "pocket",
+    "name": "Pocket Radio",
+    "category": "Radio controllers",
+    "price": 69,
+    "image": 24,
+    "specs": ["ELRS 2.4 GHz", "LCD", "USB-C"],
+    "description": "A small transmitter with a built-in display for checking model settings between flights."
+  },
+  {
+    "id": "aero",
+    "name": "Aero X1 Pro",
+    "category": "Camera drones",
+    "price": 1299,
+    "image": 0,
+    "specs": [
+      "5.1K HDR",
+      "46 min",
+      "Three-axis gimbal"
+    ],
+    "description": "A folding camera drone for detailed landscapes and steady tracking shots.",
+    "badge": "Best seller"
+  },
+  {
+    "id": "vector",
+    "name": "Vector 5 FPV",
+    "category": "FPV drones",
+    "price": 449,
+    "image": 1,
+    "specs": [
+      "5-inch",
+      "6S",
+      "Carbon frame"
+    ],
+    "description": "An open-prop freestyle quad with quick-swap arms for the track.",
+    "badge": "New"
+  },
+  {
+    "id": "atlas",
+    "name": "Atlas RTK",
+    "category": "Commercial",
+    "price": 4299,
+    "image": 2,
+    "specs": [
+      "RTK",
+      "52 min",
+      "Dual camera"
+    ],
+    "description": "Map large sites and inspect structures with a stabilized zoom camera."
+  },
+  {
+    "id": "vista",
+    "name": "Vista HD Goggles",
+    "category": "Goggles",
+    "price": 349,
+    "image": 3,
+    "specs": [
+      "1080p",
+      "100 Hz",
+      "HD receiver"
+    ],
+    "description": "An immersive first-person display with an adjustable head strap."
+  },
+  {
+    "id": "halo",
+    "name": "Halo 35 Cinewhoop",
+    "category": "FPV drones",
+    "price": 319,
+    "image": 4,
+    "specs": [
+      "3.5-inch",
+      "4S",
+      "Duct guards"
+    ],
+    "description": "A compact cinema quad for controlled fly-throughs."
+  },
+  {
+    "id": "survey",
+    "name": "Survey One",
+    "category": "Commercial",
+    "price": 2199,
+    "image": 5,
+    "specs": [
+      "20 MP",
+      "35 min",
+      "Mechanical shutter"
+    ],
+    "description": "A surveying platform for repeatable overhead images."
+  },
+  {
+    "id": "pilot",
+    "name": "Pilot RC Plus",
+    "category": "Radio controllers",
+    "price": 269,
+    "image": 6,
+    "specs": [
+      "5.5-inch",
+      "1080p",
+      "USB-C"
+    ],
+    "description": "A dedicated display and physical sticks for the Aero X1 Pro."
+  },
+  {
+    "id": "duo",
+    "name": "Aero Battery Duo",
+    "category": "Batteries",
+    "price": 149,
+    "image": 7,
+    "specs": [
+      "2 packs",
+      "4,800 mAh",
+      "Aero X1 Pro"
+    ],
+    "description": "Two replacement flight batteries for longer days on location."
+  },
+  {
+    "id": "tri",
+    "name": "Tri-Blade Props",
+    "category": "FPV parts",
+    "price": 12,
+    "image": 8,
+    "specs": [
+      "5-inch",
+      "3 blades",
+      "2 CW + 2 CCW"
+    ],
+    "description": "A set of replacement propellers for the Vector 5."
+  },
+  {
+    "id": "charge",
+    "name": "Balance Charger",
+    "category": "Accessories",
+    "price": 89,
+    "image": 9,
+    "specs": [
+      "100 W",
+      "2–6S",
+      "LCD"
+    ],
+    "description": "A compact bench charger for FPV battery packs."
+  },
+  {
+    "id": "case",
+    "name": "Transit Hard Case",
+    "category": "Accessories",
+    "price": 119,
+    "image": 10,
+    "specs": [
+      "16 L",
+      "Foam insert",
+      "Dual latch"
+    ],
+    "description": "Keep your folding drone and controller together in a padded shell."
+  },
+  {
+    "id": "nd",
+    "name": "Aero ND Filter Kit",
+    "category": "Accessories",
+    "price": 59,
+    "image": 11,
+    "specs": [
+      "ND8",
+      "ND16",
+      "ND32"
+    ],
+    "description": "Control exposure in bright scenes with three filters for the Aero X1 Pro."
+  },
+  {
+    "id": "motor",
+    "name": "Flux 2207 Motor",
+    "category": "FPV parts",
+    "price": 24,
+    "image": 12,
+    "specs": [
+      "1,850 KV",
+      "6S",
+      "5 mm shaft"
+    ],
+    "description": "A replacement brushless motor for the Vector 5."
+  },
+  {
+    "id": "frame",
+    "name": "Vector Carbon Frame",
+    "category": "FPV parts",
+    "price": 69,
+    "image": 13,
+    "specs": [
+      "5-inch",
+      "225 mm",
+      "Carbon fiber"
+    ],
+    "description": "Build a freestyle quad with individually replaceable arms."
+  },
+  {
+    "id": "board",
+    "name": "Core F7 Controller",
+    "category": "FPV parts",
+    "price": 79,
+    "image": 14,
+    "specs": [
+      "F7",
+      "6 UARTs",
+      "30.5 mm"
+    ],
+    "description": "A flight controller with USB-C and mounting holes for a standard stack."
+  },
+  {
+    "id": "swift",
+    "name": "Swift 3 Frame",
+    "category": "FPV parts",
+    "price": 45,
+    "image": 25,
+    "specs": [
+      "3-inch",
+      "4S build",
+      "20 mm stack"
+    ],
+    "description": "A compact carbon frame with violet standoffs and room for a mini electronics stack."
+  },
+  {
+    "id": "violet",
+    "name": "Orbit 1404 Motor",
+    "category": "FPV parts",
+    "price": 16,
+    "image": 26,
+    "specs": [
+      "3-inch",
+      "4S",
+      "3,800 KV"
+    ],
+    "description": "A light brushless motor for the Swift 3. Sold individually."
+  },
+  {
+    "id": "miniProp",
+    "name": "Orbit 3 Props",
+    "category": "FPV parts",
+    "price": 9,
+    "image": 27,
+    "specs": [
+      "3-inch",
+      "3 blades",
+      "2 CW + 2 CCW"
+    ],
+    "description": "Four violet propellers sized for the Swift 3."
+  },
+  {
+    "id": "spark",
+    "name": "Spark 4S Battery",
+    "category": "Batteries",
+    "price": 26,
+    "image": 28,
+    "specs": [
+      "850 mAh",
+      "4S LiPo",
+      "XT30"
+    ],
+    "description": "A compact flight pack for the Swift 3."
+  },
+  {
+    "id": "miniFC",
+    "name": "Core Mini F4",
+    "category": "FPV parts",
+    "price": 46,
+    "image": 29,
+    "specs": [
+      "20 mm",
+      "F4",
+      "4S"
+    ],
+    "description": "A compact flight controller for the Swift 3 electronics stack."
+  },
+  {
+    "id": "esc",
+    "name": "Drive 35A ESC",
+    "category": "FPV parts",
+    "price": 49,
+    "image": 30,
+    "specs": [
+      "35 A",
+      "6S",
+      "30.5 mm"
+    ],
+    "description": "Four electronic speed controllers on one board for the Flux motor set."
+  },
+  {
+    "id": "miniESC",
+    "name": "Drive Mini 20A ESC",
+    "category": "FPV parts",
+    "price": 34,
+    "image": 31,
+    "specs": [
+      "20 A",
+      "4S",
+      "20 mm"
+    ],
+    "description": "A compact four-in-one speed controller for the Orbit 1404 motor set."
+  },
+  {
+    "id": "boost",
+    "name": "Drive Pro 55A ESC",
+    "category": "FPV parts",
+    "price": 74,
+    "image": 32,
+    "specs": [
+      "55 A",
+      "6S",
+      "30.5 mm"
+    ],
+    "description": "A high-current speed controller for Flux or Surge motors."
+  },
+  {
+    "id": "rx",
+    "name": "Link Nano RX",
+    "category": "FPV parts",
+    "price": 19,
+    "image": 33,
+    "specs": [
+      "ELRS",
+      "2.4 GHz",
+      "Single antenna"
+    ],
+    "description": "A lightweight radio receiver for Link Pro and Pocket Radio transmitters."
+  },
+  {
+    "id": "dual",
+    "name": "Link Duo RX",
+    "category": "FPV parts",
+    "price": 32,
+    "image": 34,
+    "specs": [
+      "ELRS",
+      "2.4 GHz",
+      "Dual antenna"
+    ],
+    "description": "A diversity receiver with two antennas for the Link radio system."
+  },
+  {
+    "id": "vtx",
+    "name": "Relay Analog VTX",
+    "category": "FPV parts",
+    "price": 27,
+    "image": 35,
+    "specs": [
+      "Analog",
+      "5.8 GHz",
+      "Nano camera"
+    ],
+    "description": "Sends video from a Nano FPV Camera to analog goggles such as Scope."
+  },
+  {
+    "id": "digital",
+    "name": "Relay HD VTX",
+    "category": "FPV parts",
+    "price": 86,
+    "image": 36,
+    "specs": [
+      "Digital HD",
+      "5.8 GHz",
+      "Prism camera"
+    ],
+    "description": "A digital video transmitter for the Prism HD camera and Vista goggles."
+  },
+  {
+    "id": "prism",
+    "name": "Prism HD Camera",
+    "category": "FPV parts",
+    "price": 59,
+    "image": 37,
+    "specs": [
+      "Digital HD",
+      "14 mm",
+      "Relay HD"
+    ],
+    "description": "A digital camera module designed for the Relay HD video transmitter."
+  },
+  {
+    "id": "enduro",
+    "name": "Enduro 6S Battery",
+    "category": "Batteries",
+    "price": 52,
+    "image": 38,
+    "specs": [
+      "1,800 mAh",
+      "6S LiPo",
+      "XT60"
+    ],
+    "description": "Extra battery capacity for a Vector build with a little more room for weight."
+  },
+  {
+    "id": "surge",
+    "name": "Surge 2306 Motor",
+    "category": "FPV parts",
+    "price": 29,
+    "image": 39,
+    "specs": [
+      "5-inch",
+      "6S",
+      "1,950 KV"
+    ],
+    "description": "A high-output motor for the Vector frame with a Drive Pro ESC. Sold individually."
+  },
+  {
+    "id": "aqua",
+    "name": "Glide 5 Props",
+    "category": "FPV parts",
+    "price": 14,
+    "image": 40,
+    "specs": [
+      "5-inch",
+      "Low pitch",
+      "2 CW + 2 CCW"
+    ],
+    "description": "Four low-pitch teal props for a smoother response on a five-inch build."
+  },
+  {
+    "id": "pad",
+    "name": "Field Landing Pad",
+    "category": "Accessories",
+    "price": 29,
+    "image": 15,
+    "specs": [
+      "75 cm",
+      "Foldable",
+      "Carry pouch"
+    ],
+    "description": "A bright, portable takeoff surface for field shoots."
+  }
+]

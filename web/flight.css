@@ -1,0 +1,213 @@
+/* Shared racing navigation */
+:root { --night: #0b0d10; --chalk: #c0c4cd }
+header, nav details div { color: white; background: var(--night); border-color: #ffffff1c }
+header .wrap { height: clamp(68px, 5vw, 84px) }
+nav { gap: clamp(24px, 2.8vw, 52px) }
+header a:hover, nav summary:hover, nav details[open] summary, nav a[aria-current=page] { color: var(--orange) }
+nav > a { position: relative }
+nav > a[aria-current=page]::after {
+  content: ""; position: absolute; height: 2px; bottom: -9px; left: 0; right: 0; background: currentColor;
+}
+nav details div { max-height: 72vh; overflow: auto; border: 1px solid #fff2 }
+nav details a:hover { background: #fff1 }
+.explore-links { display: flex; flex-wrap: wrap; column-gap: 14px; margin-top: 12px }
+
+/* Racing cover */
+#store { background: white }
+.hero { box-shadow: inset 0 -60px 80px -47px #08090c }
+.hero[data-id=race] { --art: url(race.png) }
+.hero .wrap { height: clamp(445px, 37vw, 760px) }
+#slide { padding-bottom: 0 }
+.hero[data-id=race] h1 {
+  font-size: clamp(80px, 7.3vw, 145px); line-height: .86; letter-spacing: -.04em;
+  margin: clamp(18px, 1.5vw, 32px) 0 clamp(19px, 1.6vw, 32px) -.04em;
+  transform: none; -webkit-text-stroke: .012em;
+}
+.hero[data-id=race] h1 em, .hero[data-id=race] h1 span {
+  display: block; width: fit-content; transform: skewX(-10deg) scaleX(.95); transform-origin: left;
+}
+.hero .offer { margin-top: clamp(22px, 1.9vw, 36px); gap: 15px }
+.hero p { font-size: clamp(16px, 1.22vw, 23px); color: #dedfe4 }
+.offer .gear, .offer .primary {
+  padding: 0 clamp(20px, 1.75vw, 36px); height: clamp(48px, 3.55vw, 62px);
+  display: flex; align-items: center; gap: 11px; font-size: clamp(15px, 1.05vw, 20px);
+  font-weight: 650; letter-spacing: 0; border-radius: 6px;
+}
+.offer .gear { background: #13141877; border: 1px solid #fff7 }
+.offer .gear:hover { background: white; color: var(--night) }
+.offer .gear svg { width: 19px }
+.offer .primary svg { width: 16px }
+.controls { bottom: 4%; width: auto; right: 0; gap: 26px }
+.controls #slides { gap: 6px }
+#slides button::after { width: 23px; height: 3px; background: #ffffff88 }
+#slides [aria-pressed=true]::after { background: var(--orange); width: 36px }
+.arrows button { background: #05070a88; width: 38px; height: 38px }
+.arrows svg { width: 18px }
+.discover, #explore { background: var(--night); color: white }
+.stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 1.55vw, 30px); padding-block: clamp(26px, 2.3vw, 44px) }
+.stories a {
+  isolation: isolate; position: relative; overflow: hidden; border-radius: 10px;
+  display: flex; flex-direction: column; justify-content: flex-end; min-height: 172px;
+  aspect-ratio: 1.98; padding: 6%; border: 1px solid #ffffff24;
+}
+.stories a:hover { color: white }
+.stories a::before, .stories img { content: ""; position: absolute; inset: 0; z-index: -1 }
+.stories a::before { background: linear-gradient(15deg, #040506fa, #040506a1 32%, transparent 73%) }
+.stories img { width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .5s }
+.stories a:hover img { transform: scale(1.06) }
+.stories strong { font-size: clamp(19px, 1.72vw, 32px); line-height: 1.18; letter-spacing: -.035em; max-width: 85% }
+.stories small, .guide small { display: block; font-size: 12px; letter-spacing: .15em; text-transform: uppercase; font-weight: 700; color: #ff7439; margin-bottom: 8px }
+.stories svg {
+  position: absolute; bottom: 12%; right: 6%; width: 34px; height: 34px; padding: 7px;
+  border: 1px solid #fff8; border-radius: 50%; transform: rotate(-45deg); transition: background .2s;
+}
+.stories a:hover svg { background: var(--orange); border-color: var(--orange) }
+
+/* Field guide */
+.guide { max-width: 1230px; padding-block: clamp(35px, 3.5vw, 65px) 38px }
+.guide h1 { font-size: clamp(38px, 4vw, 74px); letter-spacing: -.05em; margin-top: 10px }
+.guide h2 { font-size: clamp(26px, 2.1vw, 38px) }
+.guide p { font-size: 17px; color: var(--chalk); line-height: 1.65; margin: 14px 0 }
+.guide .intro { margin: 12px 0 28px }
+.guide a:hover, .guide button:hover:enabled, .concepts a { color: #ff874f }
+.guide-end { margin-top: 46px; padding-top: 25px; border-top: 1px solid #ffffff30 }
+.guide .more { margin-top: 22px; color: white; text-align: left; justify-content: start }
+.guide-end .more { margin-top: 0 }
+.reading { max-width: 760px; margin: 48px auto 0 }
+.reading h3 { font-size: 22px; margin-top: 24px }
+.source { display: block; margin-top: 24px; color: #aab0bf; font-size: 14px; text-decoration: underline; text-underline-offset: 4px }
+.lab-grid, .era, .experiment { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4%; align-items: center }
+.cutaway { position: relative; aspect-ratio: 1280 / 763; border-radius: 12px; overflow: hidden }
+.cutaway img { position: absolute; height: 100%; right: 0 }
+.cutaway button {
+  position: absolute; transform: translate(-50%, -50%); border: 2px solid white; border-radius: 50%;
+  background: #08090ed9; box-shadow: 0 0 0 5px #ffffff33; width: 32px; height: 32px; font-size: 13px;
+}
+.cutaway button[aria-pressed=true], .cutaway button:hover:enabled { background: var(--orange); color: white; box-shadow: 0 0 0 8px #ff763154 }
+.choices { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 26px }
+.choices button, .race-actions button {
+  border: 1px solid #ffffff47; background: #141821; color: #eef2f8; border-radius: 6px; padding: 10px 17px;
+}
+.choices button[aria-pressed=true] { border-color: var(--orange); background: #381b12; color: #ff8d5d }
+.years { display: grid; grid-template-columns: repeat(6, 1fr) 1.35fr; gap: 0; margin: 18px 0 32px }
+.years a {
+  font-size: clamp(16px, 1.6vw, 28px); color: #c1c6ce; text-align: center; font-variant-numeric: tabular-nums;
+  border-bottom: 3px solid #ffffff30; padding: 14px 0; font-weight: 600;
+}
+.years a[aria-current=step] { color: var(--orange); border-color: var(--orange) }
+.era { grid-template-columns: 1.2fr 1fr }
+.era > div:first-child { position: relative; overflow: hidden; border-radius: 12px }
+.era img { display: block; width: 100%; aspect-ratio: 1.5; object-fit: cover; object-position: 77% center }
+.era img[src="history.png"], .era img[src="future.png"] { object-position: center }
+.era span { position: absolute; bottom: 16px; left: 16px; padding: 4px 8px; border-radius: 4px; color: #eee; background: #08090daa; font-size: 12px }
+.concepts details { border-bottom: 1px solid #ffffff35 }
+.concepts summary { padding-block: 18px; justify-content: space-between; font-size: clamp(19px, 1.5vw, 25px); font-weight: 650 }
+.concepts p { margin-top: 0 }
+.experiment { background: #151920; border-radius: 12px; padding: 4%; margin-top: 48px; grid-template-columns: 1fr 1fr; gap: 7% }
+.experiment label { display: block; margin-top: 22px; font-weight: 600 }
+.experiment label output { float: right; font-variant-numeric: tabular-nums }
+.experiment input { display: block; margin: 12px 0 0; accent-color: var(--orange); cursor: pointer }
+.meter output { font-size: clamp(54px, 5vw, 90px); font-weight: 750; color: var(--orange); letter-spacing: -.045em; line-height: 1 }
+.meter p { font-size: 15px }
+.ruler { background: repeating-linear-gradient(90deg, #ffffff55 0 1px, transparent 1px 6.6667%); margin: 28px 0 8px; border-right: 1px solid #ffffff55 }
+.ruler i { display: block; height: 28px; background: var(--orange); border-right: 2px solid white }
+
+/* Time trial */
+.track {
+  position: relative; height: clamp(350px, 52vh, 650px); border-radius: 12px;
+  overflow: hidden; background: #101728; isolation: isolate;
+}
+.track canvas { width: 100%; height: 100%; touch-action: none; cursor: crosshair }
+.hud, #progress, #overlay { position: absolute; inset: 0 }
+.hud {
+  bottom: auto; padding: 20px 3%; font: bold clamp(15px, 1.25vw, 22px) monospace;
+  background: linear-gradient(#060a14aa, transparent); pointer-events: none;
+}
+#progress { top: auto; width: 0; height: 5px; background: var(--orange); pointer-events: none }
+#overlay { display: flex; flex-direction: column; justify-content: center; align-items: center; background: #0608109c; backdrop-filter: blur(3px) }
+#overlay h2 { font-size: clamp(30px, 3vw, 54px) }
+#overlay .choices { margin: 20px 0 12px }
+#overlay span { font-size: 14px; color: #e0e2ee }
+#launch { margin-top: 20px }
+#launch:hover { color: white }
+#launch svg { width: 16px }
+.race-actions { margin-top: 16px }
+.race-actions p { margin: 0 auto 0 0; font-size: 15px }
+@media(max-width: 1100px) {
+  .hero .wrap { height: 410px }
+  .hero { background-position: center, 34% center }
+  .stories strong { font-size: 18px }
+  .stories svg { width: 28px; height: 28px; padding: 5px }
+  .lab-grid { grid-template-columns: 1.15fr 1fr }
+  .guide p { font-size: 16px }
+}
+@media(max-width: 940px) {
+  header nav { background: var(--night); max-height: 85vh; overflow-y: auto }
+  nav > a[aria-current=page]::after { display: none }
+  nav details div { border: 0; max-height: none; width: auto }
+  .hero .wrap { height: 365px }
+  .hero[data-id=race] h1 { font-size: 66px }
+  .hero p { max-width: 315px }
+  .hero .offer { gap: 12px }
+  .offer .gear, .offer .primary { padding-inline: 16px; font-size: 14px; height: 44px }
+  .stories { gap: 10px }
+  .stories small { font-size: 10px; margin-bottom: 4px }
+  .stories a { aspect-ratio: auto; min-height: 155px }
+  .lab-grid, .era, .experiment { gap: 24px; grid-template-columns: 1fr }
+  .cutaway, .era > div:first-child { width: 100%; max-width: 630px; margin: auto }
+  #component { min-height: 196px }
+  .years a { margin: 0; display: block }
+}
+@media(max-width: 740px) {
+  header .wrap { height: 62px }
+  .hero .wrap { height: clamp(510px, 100vw, 620px); align-items: end }
+  .hero {
+    background: linear-gradient(0deg,#0a0b0e 46%, transparent 58%),
+      var(--art) right top / auto min(55%, 61vw) no-repeat, #0a0b0e;
+  }
+  .hero[data-id=race] {
+    background: linear-gradient(0deg,#06080a 41%, transparent 59%),
+      var(--art) 89% top / auto min(59%, 72vw) no-repeat, #06080a;
+  }
+  #slide { padding-bottom: 64px }
+  .hero[data-id=race] h1 { font-size: clamp(50px, 14vw, 75px); margin: 12px 0 }
+  .hero p { font-size: 14px; max-width: none }
+  .hero .offer { margin-top: 18px; gap: 10px }
+  .offer .gear, .offer .primary { padding-inline: 16px; gap: 8px }
+  .controls { bottom: 9px; justify-content: space-between; width: 100% }
+  .arrows button { width: 34px; height: 34px }
+  .stories { grid-template-columns: 1fr; gap: 16px; padding: 20px 0 26px }
+  .stories a { aspect-ratio: 2.35; min-height: 155px; padding: 5% }
+  .stories strong { font-size: 23px }
+  .stories small { font-size: 11px }
+  .stories svg { width: 34px; height: 34px; right: 5%; padding: 7px }
+  .guide h1 { font-size: 34px }
+  .guide .intro { margin-bottom: 18px }
+  .guide p { font-size: 15px }
+  .cutaway button { width: 26px; height: 26px; font-size: 12px }
+  .choices { justify-content: start; gap: 7px; margin-top: 14px }
+  .choices button { font-size: 13px; padding: 10px 12px }
+  .guide-end, .guide-end .more { font-size: 14px }
+  .years { margin-bottom: 24px }
+  .years a { font-size: clamp(12px, 3.5vw, 15px) }
+  .race-actions { flex-wrap: wrap }
+  .race-actions p { width: 100% }
+  .hud { padding: 14px 10px; font-size: 13px }
+  .track { height: clamp(325px, 47svh, 480px) }
+  .experiment { padding: 24px 18px }
+}
+@media(max-width: 375px) {
+  .hero .wrap { height: 480px }
+  .hero p { max-width: 275px }
+  .offer .gear, .offer .primary { padding-inline: 12px }
+  .stories strong { font-size: 20px }
+}
+@media(prefers-reduced-motion: no-preference) {
+  #slide, .guide { animation: enter .35s ease-out }
+  .cutaway button[aria-pressed=true] { animation: locate 2s ease-in-out infinite alternate }
+  @keyframes enter { from { opacity: .1; translate: 0 9px } }
+  @keyframes locate { to { box-shadow: 0 0 0 12px #ff76310a } }
+}
+@media(prefers-reduced-motion: reduce) {
+  .stories img, .photo { transition: none }
+}

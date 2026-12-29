@@ -1,0 +1,24 @@
+# Image-only deployment. Keep the web service on the loopback address.
+name: rootfpv-hub
+services:
+  api:
+    image: ${DOCKERHUB_NAMESPACE:?Set DOCKERHUB_NAMESPACE}/rootfpv-api:${RELEASE:?Set RELEASE}
+    volumes:
+      - orders:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  web:
+    image: ${DOCKERHUB_NAMESPACE:?Set DOCKERHUB_NAMESPACE}/rootfpv-web:${RELEASE:?Set RELEASE}
+    ports:
+      - "127.0.0.1:${SHOP_PORT:-8794}:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+volumes:
+  orders:
